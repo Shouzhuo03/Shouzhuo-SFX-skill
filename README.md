@@ -15,10 +15,23 @@ Load [shouzhuo-sfx](shouzhuo-sfx/) in a compatible agent. The skill outputs a st
 
 ## 音效预览
 
-- [点击 · Click](downloads/demos/mouse_click_sfx_final.wav)
-- [打字 · Type](downloads/demos/typing_sfx_final.wav)
-- [选中 · Select](downloads/demos/select_sfx_final.wav)
-- [转场 · Whoosh](downloads/demos/whoosh_sfx_final.wav)
+GitHub 播放器默认静音，试听时可点扬声器图标打开声音。
+
+**点击 · Click** · [WAV](downloads/demos/mouse_click_sfx_final.wav)
+
+https://github.com/user-attachments/assets/2677f160-0375-4d87-bdc9-fdc75649ff26
+
+**打字 · Type** · [WAV](downloads/demos/typing_sfx_final.wav)
+
+https://github.com/user-attachments/assets/0bd40054-d434-492e-a50c-f98239ff094e
+
+**选中 · Select** · [WAV](downloads/demos/select_sfx_final.wav)
+
+https://github.com/user-attachments/assets/d61330c2-b51c-4f90-85b0-ca591a6e83da
+
+**转场 · Whoosh** · [WAV](downloads/demos/whoosh_sfx_final.wav)
+
+https://github.com/user-attachments/assets/f14ad020-ffdd-469e-aa8b-9cec4c464071
 
 ## 工作原理
 
